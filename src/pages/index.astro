@@ -63,7 +63,9 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
     <div class="bg-navy-1000 border-t border-b border-gold-500/40">
       <a href={`tel:${PHONE_TEL}`} class="flex items-center justify-center gap-3 py-4 text-center">
         <span class="text-gold-400 text-xs sm:text-sm tracking-wide-lg uppercase" style="text-shadow: 0 0 18px rgba(201,164,74,0.4);">
-          Free Consultation — Call 24/7 — {PHONE}
+          Free Consultation — Call Anytime
+          <span class="hidden sm:inline">—</span>
+          <span class="block sm:inline mt-1 sm:mt-0 whitespace-nowrap">{PHONE}</span>
         </span>
       </a>
     </div>
@@ -82,8 +84,8 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
         <h2 class="font-serif text-navy-900 text-3xl sm:text-4xl leading-snug">Prince Charles Yakubu</h2>
         <div class="glow-rule w-12 mt-5 mb-6"></div>
         <p class="text-navy-900/80 leading-relaxed">
-          Former public defender. Trained in the Philadelphia DA's Homicide Unit. Every case is
-          handled directly by the attorney — from the first call through final resolution.
+          Former public defender. Trained in the Philadelphia DA's Homicide Unit. You work
+          directly with the attorney handling your case.
         </p>
         <p class="mt-5 text-navy-900/80 leading-relaxed">
           For five years I defended people who could not choose their lawyer, with a caseload that

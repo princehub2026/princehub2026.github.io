@@ -18,7 +18,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
       class="inline-block mt-6 text-gold-400 text-xs sm:text-sm tracking-wide-lg uppercase border-b border-gold-500 pb-1 hover:text-gold-300 transition-colors"
      
     >
-      Free Consultation — Call 24/7: {PHONE}
+      Free Consultation — Call Anytime: <span class="whitespace-nowrap">{PHONE}</span>
     </a>
   </section>
 
@@ -79,11 +79,13 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
         class="group flex items-center gap-4 bg-navy-950/60 hover:bg-navy-950 transition-colors px-4 py-3 max-w-md w-full"
         style="background-color:rgba(4,9,20,0.62);"
       >
-        <img
-          src="/images/placeholders/sju-photo.jpg"
-          alt="Saint Joseph's University campus — photo to be added"
-          class="w-16 h-16 sm:w-20 sm:h-20 object-cover flex-shrink-0"
-        />
+        <svg viewBox="0 0 64 64" aria-hidden="true" class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0" fill="none" stroke="#c9a44a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 12h40v36a5 5 0 0 0 5 5H13a5 5 0 0 1-5-5z" />
+          <path d="M48 22h9v26a4.5 4.5 0 0 1-9 0" />
+          <path d="M14 20h28" stroke-width="2.6" />
+          <rect x="14" y="27" width="12" height="11" />
+          <path d="M31 28h11M31 33h11M31 38h11M14 44h28" />
+        </svg>
         <span class="text-left">
           <span class="block text-gold-400 text-[10px] tracking-wide-sm uppercase mb-1">
             Featured by Saint Joseph's University
@@ -115,7 +117,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
       <p class="text-gold-600 text-xs tracking-wide-lg uppercase text-center mb-10">What to Expect</p>
       <div class="grid sm:grid-cols-3 gap-10">
         {[
-          { title: "Direct Access", body: "You will always be speaking with me, not staff standing in for me." },
+          { title: "Direct Access", body: "You deal directly with me, the attorney handling your case." },
           { title: "Clear Communication", body: "You'll know where your case stands, at every stage." },
           { title: "Trial-Ready Strategy", body: "Every case is prepared with the same rigor, whether it resolves through negotiation or in front of a jury." },
         ].map((item) => (
@@ -136,7 +138,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
       class="inline-block px-8 py-3.5 btn-foil text-sm tracking-wide-sm uppercase font-medium"
      
     >
-      Free Consultation — Call 24/7
+      Free Consultation — Call Anytime
     </a>
   </section>
 </BaseLayout>

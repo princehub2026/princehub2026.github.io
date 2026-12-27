@@ -11,7 +11,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
 ---
 <BaseLayout
   title="Contact"
-  description="Contact Yakubu Law for a free consultation. Available 24/7 by phone."
+  description="Contact Yakubu Law for a free consultation by phone. Call or text anytime."
 >
   <section class="bg-navy-950 glow-top noise pt-16 pb-12 sm:pt-20 sm:pb-16 text-center">
     <p class="text-gold-400 text-xs tracking-wide-lg uppercase">Contact</p>
@@ -27,7 +27,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
           class="block text-center px-6 py-5 bg-navy-950 text-cream-50 mb-4 border border-gold-500/40 shadow-[0_0_28px_-6px_rgba(201,164,74,0.35)] transition-shadow hover:shadow-[0_0_34px_-4px_rgba(201,164,74,0.5)]"
          
         >
-          <span class="block text-[11px] tracking-wide-lg uppercase text-gold-400 mb-1">Call 24/7</span>
+          <span class="block text-[11px] tracking-wide-lg uppercase text-gold-400 mb-1">Call Anytime</span>
           <span class="font-serif text-xl">{PHONE}</span>
         </a>
         <a
@@ -50,7 +50,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
             <circle cx="43" cy="47" r="5" stroke-width="1.6" />
           </svg>
           <p class="font-serif text-cream-50 text-lg mt-4">When is my next court date?</p>
-          <p class="text-cream-100/60 text-sm mt-2 leading-relaxed">
+          <p class="text-cream-100/75 text-sm mt-2 leading-relaxed">
             Look up any Pennsylvania case on the courts' public docket portal.
           </p>
           <span class="inline-block mt-4 text-[11px] tracking-wide-lg uppercase text-gold-400 border-b border-gold-500/60 pb-0.5">
@@ -60,7 +60,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
 
         <div class="hairline-static my-8"></div>
 
-        <p class="text-navy-900/50 text-xs tracking-wide-sm uppercase mb-1">Fees</p>
+        <p class="text-navy-900/75 text-xs tracking-wide-sm uppercase mb-1">Fees</p>
         <p class="text-navy-900/70 text-sm leading-relaxed">
           Most criminal matters are handled on a flat fee. Every case is different, so no price can be
           quoted before I know the facts — but once a fee is quoted, there are no hidden costs.
@@ -73,7 +73,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
 
         <div class="hairline-static my-8"></div>
 
-        <p class="text-navy-900/50 text-xs tracking-wide-sm uppercase mb-1">Office</p>
+        <p class="text-navy-900/75 text-xs tracking-wide-sm uppercase mb-1">Office</p>
         <address class="not-italic text-navy-900/80 text-sm leading-relaxed">
           {FIRM.street}<br/>
           {FIRM.locality}, {FIRM.region} {FIRM.postalCode}
@@ -84,10 +84,10 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
 
         <div class="hairline-static my-8"></div>
 
-        <p class="text-navy-900/50 text-xs tracking-wide-sm uppercase mb-1">Where I Practice</p>
+        <p class="text-navy-900/75 text-xs tracking-wide-sm uppercase mb-1">Where I Practice</p>
         <p class="text-navy-900/70 text-sm leading-relaxed">
           Bucks, Chester, Delaware, Montgomery and Philadelphia counties.<br/>
-          Consultations by phone, 24/7.
+          Consultations by phone.
         </p>
         <img
           src="/images/attorney-contact.jpg"
@@ -104,20 +104,20 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
           <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label for="name" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">Name</label>
+              <label for="name" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Name</label>
               <input id="name" name="name" type="text" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
             </div>
             <div>
-              <label for="phone" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">Phone</label>
+              <label for="phone" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Phone</label>
               <input id="phone" name="phone" type="tel" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
             </div>
           </div>
           <div>
-            <label for="email" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">Email</label>
+            <label for="email" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Email</label>
             <input id="email" name="email" type="email" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
           </div>
           <div>
-            <label for="matter" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">What is this about? <span class="normal-case text-navy-900/40">(optional)</span></label>
+            <label for="matter" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">What is this about? <span class="normal-case text-navy-900/75">(optional)</span></label>
             <select id="matter" name="matter" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500">
               <option value="">Select one</option>
               <option value="Criminal or traffic matter">Criminal or traffic matter</option>
@@ -127,22 +127,22 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
           </div>
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
-              <label for="county" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">County</label>
+              <label for="county" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">County</label>
               <select id="county" name="county" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500">
                 <option value="">Select a county</option>
                 {counties.map((c) => <option value={c.slug}>{c.name}</option>)}
               </select>
             </div>
             <div>
-              <label for="docket" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">Docket Number <span class="normal-case text-navy-900/40">(optional)</span></label>
-              <input id="docket" name="docket" type="text" placeholder="If known — it's on your court paperwork" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 placeholder:text-navy-900/35 placeholder:text-sm focus:outline-none focus:border-gold-500" />
+              <label for="docket" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Docket Number <span class="normal-case text-navy-900/75">(optional)</span></label>
+              <input id="docket" name="docket" type="text" placeholder="If known — it's on your court paperwork" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 placeholder:text-navy-900/75 placeholder:text-sm focus:outline-none focus:border-gold-500" />
             </div>
           </div>
           <div>
-            <label for="message" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/60 mb-1.5">Message</label>
+            <label for="message" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Message</label>
             <textarea id="message" name="message" rows="5" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500"></textarea>
           </div>
-          <p class="text-navy-900/55 text-xs leading-relaxed mt-1">
+          <p class="text-navy-900/75 text-xs leading-relaxed mt-1">
             Submitting this form does not create an attorney-client relationship. Please don't
             include confidential details about your case until we've spoken and confirmed there
             is no conflict. <a href="/privacy" class="text-gold-600 border-b border-gold-500/50 hover:text-gold-500">How your information is handled</a>.
