@@ -6,8 +6,8 @@ const PHONE = "484-944-0834";
 const PHONE_TEL = PHONE.replace(/\D/g, "");
 ---
 <BaseLayout
-  title="Trial Ready Criminal Defense"
-  description="Yakubu Law is a Pennsylvania criminal defense practice prepared to take every case to trial — from DUI to homicide. Free consultation, available 24/7."
+  title="Criminal Defense & Personal Injury"
+  description="Yakubu Law is a Pennsylvania criminal defense firm handling charges from DUI to homicide. The firm also accepts personal injury cases. Free consultation."
 >
   <!-- Hero -->
   <section class="relative">
@@ -48,6 +48,17 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
       </span>
     </a>
 
+    <!-- Injured? — quieter companion to the strip above; criminal defense stays first -->
+    <a
+      href="/practice-areas/personal-injury"
+      class="group block bg-cream-50 border-b border-gold-500/30 py-5 sm:py-6 text-center transition-colors hover:bg-cream-100"
+    >
+      <span class="font-serif text-navy-900 text-lg sm:text-xl">Injured in a crash or a fall?</span>
+      <span class="block mt-1.5 text-[11px] tracking-wide-lg uppercase text-gold-600 group-hover:text-gold-700">
+        What to do first &rarr;
+      </span>
+    </a>
+
     <!-- Slim CTA utility bar directly under hero -->
     <div class="bg-navy-1000 border-t border-b border-gold-500/40">
       <a href={`tel:${PHONE_TEL}`} class="flex items-center justify-center gap-3 py-4 text-center">
@@ -64,7 +75,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
   <section class="bg-cream-50 py-16 sm:py-24">
     <div class="mx-auto max-w-5xl px-6 grid sm:grid-cols-5 gap-10 sm:gap-14 items-center">
       <div class="sm:col-span-2 reveal">
-        <img src="/images/attorney-columns.jpg" alt="Prince Charles Yakubu, criminal defense attorney" class="w-full aspect-[4/5] object-cover" loading="lazy" />
+        <img src="/images/attorney-columns.jpg" alt="Attorney Prince Charles Yakubu" class="w-full aspect-[4/5] object-cover" loading="lazy" />
       </div>
       <div class="sm:col-span-3 reveal">
         <p class="text-gold-600 text-xs tracking-wide-lg uppercase mb-4">The Attorney</p>

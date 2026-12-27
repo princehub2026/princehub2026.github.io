@@ -68,11 +68,12 @@ const categories: Category[] = [
   { slug: "return-of-property", title: "Return of Property", summary: legacy("return-of-property")?.summary, consequences: legacy("return-of-property")?.consequences, questions: [...pc("return-of-property"), ...(legacy("return-of-property")?.questions ?? [])] },
   { slug: "pfa", title: "PFA Orders", summary: legacy("pfa")?.summary, consequences: legacy("pfa")?.consequences, questions: [...pc("pfa"), ...(legacy("pfa")?.questions ?? [])] },
   { slug: "expungement", title: "Expungement & Clean Slate", questions: pc("expungement") },
+  { slug: "personal-injury", title: "Personal Injury", questions: pc("personal-injury") },
 ];
 ---
 <BaseLayout
   title="FAQ"
-  description="Answers to common questions about Pennsylvania criminal cases — the court process, DUI, drug charges, firearms, PFA orders, expungement, warrants, and more."
+  description="Answers to common questions about Pennsylvania criminal cases and injury claims — the court process, DUI, drug charges, firearms, expungement, car accidents, and more."
 >
   <section class="bg-navy-950 glow-top noise pt-16 pb-12 sm:pt-20 sm:pb-16 text-center">
     <p class="text-gold-400 text-xs tracking-wide-lg uppercase">FAQ</p>
