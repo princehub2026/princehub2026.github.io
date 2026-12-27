@@ -1,6 +1,7 @@
 ---
 import { practiceAreas } from "../data/practiceAreas";
 import { counties } from "../data/counties";
+import { FIRM } from "../data/firm";
 const PHONE = "484-944-0834";
 const PHONE_TEL = "484-944-0834".replace(/\D/g, "");
 ---
@@ -11,11 +12,11 @@ const PHONE_TEL = "484-944-0834".replace(/\D/g, "");
         <img src="/images/logo-crest.png" alt="Yakubu Law crest" class="h-12 sm:h-14 w-auto crest-glow" />
         <span class="hidden sm:flex flex-col leading-tight">
           <span class="font-serif text-xl tracking-wide-sm text-cream-50">YAKUBU LAW</span>
-          <span class="text-[10px] tracking-wide-lg uppercase foil-text">Trial Ready Criminal Defense</span>
+          <span class="text-[10px] tracking-wide-lg uppercase foil-text">{FIRM.tagline}</span>
         </span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-8 text-sm tracking-wide-sm uppercase text-cream-100/80">
+      <nav class="hidden lg:flex items-center gap-4 xl:gap-8 text-xs xl:text-sm whitespace-nowrap tracking-wide-sm uppercase text-cream-100/80">
         <a href="/about" class="wipe-link hover:text-gold-400 transition-colors">About</a>
 
         <div class="relative group">
@@ -64,7 +65,7 @@ const PHONE_TEL = "484-944-0834".replace(/\D/g, "");
       </nav>
 
       <div class="flex items-center gap-4">
-        <a href={`tel:${PHONE_TEL}`} class="hidden sm:inline-flex items-center gap-2 border border-gold-500 text-gold-400 text-xs tracking-wide-sm uppercase px-4 py-2 transition-all hover:bg-gold-500/10 hover:shadow-[0_0_22px_rgba(201,164,74,0.35)]">
+        <a href={`tel:${PHONE_TEL}`} class="hidden sm:inline-flex items-center gap-2 whitespace-nowrap border border-gold-500 text-gold-400 text-xs tracking-wide-sm uppercase px-4 py-2 transition-all hover:bg-gold-500/10 hover:shadow-[0_0_22px_rgba(201,164,74,0.35)]">
           Call {PHONE}
         </a>
         <button id="menu-toggle" class="lg:hidden text-cream-50 p-2" aria-label="Toggle menu" aria-expanded="false">

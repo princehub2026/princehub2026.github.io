@@ -3,7 +3,7 @@ import { practiceAreas } from "../data/practiceAreas";
 import type { PracticeArea } from "../data/practiceAreas";
 import { getPracticeContent } from "../data/practiceContent";
 import CampusList from "./CampusList.astro";
-import { firmNode } from "../data/firm";
+import { FIRM, firmNode } from "../data/firm";
 
 interface Props {
   area: PracticeArea;
@@ -15,7 +15,7 @@ const PHONE = "484-944-0834";
 const PHONE_TEL = PHONE.replace(/\D/g, "");
 const content = getPracticeContent(area.slug);
 
-const related = practiceAreas.filter((pa) => pa.slug !== area.slug).slice(0, 7);
+const related = practiceAreas.filter((pa) => pa.slug !== area.slug).slice(0, 8);
 const bandPhotos = [
   { src: "/images/hero-courthouse.jpg", pos: "50% 30%" },
   { src: "/images/courthouse-steps.jpg", pos: "50% 45%" },
@@ -110,10 +110,10 @@ const schema = content
       <aside class="hidden lg:block lg:col-span-4">
         <div class="sticky top-24">
           <div class="bg-navy-950 border border-gold-500/30 shadow-[0_0_28px_-8px_rgba(201,164,74,0.35)]">
-            <img src="/images/attorney-card.jpg" alt="Prince Charles Yakubu, criminal defense attorney" class="w-full aspect-square object-cover" loading="lazy" />
+            <img src="/images/attorney-card.jpg" alt="Attorney Prince Charles Yakubu" class="w-full aspect-square object-cover" loading="lazy" />
             <div class="p-6 text-center">
               <p class="font-serif text-cream-50 text-xl leading-snug">Prince Charles Yakubu</p>
-              <p class="text-gold-400 text-[10px] tracking-wide-lg uppercase mt-1.5">Trial Ready Criminal Defense</p>
+              <p class="text-gold-400 text-[10px] tracking-wide-lg uppercase mt-1.5">{FIRM.tagline}</p>
               <a href={`tel:${PHONE_TEL}`} class="block mt-5 px-6 py-3 btn-foil text-sm tracking-wide-sm uppercase font-medium">
                 Call {PHONE}
               </a>
