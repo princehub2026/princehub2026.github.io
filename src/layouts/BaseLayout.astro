@@ -10,6 +10,9 @@ interface Props {
   description: string;
 }
 const { title, description } = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+const isNotFound = Astro.url.pathname.startsWith("/404");
+const previewImage = new URL("/images/link-preview.jpg", Astro.site).href;
 
 // Sitewide identity for search engines. One node, one @id, every page — so the site
 // never describes itself as two different businesses.
@@ -42,6 +45,14 @@ const firmSchema = { "@context": "https://schema.org", ...firmNode };
     <meta property="og:title" content={`${title} | Yakubu Law`} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Yakubu Law" />
+    <meta property="og:image" content={previewImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yakubu Law — Criminal Defense & Personal Injury" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {!isNotFound && <meta property="og:url" content={pageUrl} />}
+    {!isNotFound && <link rel="canonical" href={pageUrl} />}
     <script type="application/ld+json" set:html={JSON.stringify(firmSchema)}></script>
     <script is:inline>document.documentElement.classList.add("js");</script>
   </head>
