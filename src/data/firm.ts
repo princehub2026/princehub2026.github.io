@@ -25,7 +25,7 @@ export const FIRM = {
   // space, not staffed locations, and listing them would invite walk-ins and create
   // directory entries that cannot be verified.
   satelliteNote: "Additional offices in Philadelphia and Delaware County.",
-  appointmentNote: "Consultations by phone, 24/7. Meetings by appointment.",
+  appointmentNote: "Consultations by phone. Meetings by appointment.",
 } as const;
 
 export const COUNTIES_SERVED = [
