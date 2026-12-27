@@ -9,7 +9,7 @@ import { philadelphiaFacilityGroups } from "../data/philadelphiaFacilities";
       <div class="hairline-static mt-6"></div>
 
       {group.localityNote && (
-        <p class="text-navy-900/60 text-sm mt-6">{group.localityNote}</p>
+        <p class="text-navy-900/75 text-sm mt-6">{group.localityNote}</p>
       )}
 
       <div class="mt-8 grid sm:grid-cols-2 gap-x-10 gap-y-8">
@@ -23,7 +23,7 @@ import { philadelphiaFacilityGroups } from "../data/philadelphiaFacilities";
               <a href={`tel:${f.phone.replace(/\D/g, "")}`} class="inline-block text-navy-900/70 text-sm mt-0.5 hover:text-gold-600">{f.phone}</a>
             )}
             {f.note && (
-              <p class="text-navy-900/55 text-sm mt-2.5 leading-relaxed">{f.note}</p>
+              <p class="text-navy-900/75 text-sm mt-2.5 leading-relaxed">{f.note}</p>
             )}
           </div>
         ))}
@@ -32,7 +32,7 @@ import { philadelphiaFacilityGroups } from "../data/philadelphiaFacilities";
       {group.footnote && (
         <>
           <div class="hairline-static mt-10"></div>
-          <p class="text-navy-900/60 text-sm mt-6 leading-relaxed">{group.footnote}</p>
+          <p class="text-navy-900/75 text-sm mt-6 leading-relaxed">{group.footnote}</p>
         </>
       )}
     </div>

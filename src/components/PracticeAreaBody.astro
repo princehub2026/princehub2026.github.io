@@ -46,7 +46,7 @@ const schema = content
 <section class="relative overflow-hidden bg-navy-950 glow-top noise pt-14 pb-12 sm:pt-20 sm:pb-16">
   <img src="/images/logo-crest.png" alt="" aria-hidden="true" class="hidden sm:block absolute h-[340px] w-auto pointer-events-none select-none" style="position:absolute; right:-3rem; top:50%; transform:translateY(-50%); opacity:0.09;" />
   <div class="relative mx-auto max-w-4xl px-6">
-    <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/45 mb-6 flex flex-wrap gap-x-2">
+    <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-6 flex flex-wrap gap-x-2">
       {breadcrumb.map((b, i) => (
         <>
           {i > 0 && <span aria-hidden="true">/</span>}
@@ -72,7 +72,7 @@ const schema = content
         {area.children.map((c) => (
           <a href={`${parentPath}/${c.slug}`} class="block border-t pt-4 group border-gold-500/30">
             <h3 class="font-serif text-lg text-navy-900 group-hover:text-gold-600 transition-colors">{c.name}</h3>
-            <p class="text-sm text-navy-900/60 mt-1">{c.short}</p>
+            <p class="text-sm text-navy-900/75 mt-1">{c.short}</p>
           </a>
         ))}
       </div>
@@ -117,7 +117,7 @@ const schema = content
               <a href={`tel:${PHONE_TEL}`} class="block mt-5 px-6 py-3 btn-foil text-sm tracking-wide-sm uppercase font-medium">
                 Call {PHONE}
               </a>
-              <p class="text-cream-100/55 text-[11px] tracking-wide-sm uppercase mt-3">Free Consultation &middot; Available 24/7</p>
+              <p class="text-cream-100/75 text-[11px] tracking-wide-sm uppercase mt-3">Free Consultation &middot; Call Anytime</p>
             </div>
           </div>
 
@@ -164,11 +164,11 @@ const schema = content
               {item.q}
               <span class="text-gold-400 text-lg shrink-0 group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
             </summary>
-            <p class="text-cream-100/65 text-sm leading-relaxed mt-3">{item.a}</p>
+            <p class="text-cream-100/75 text-sm leading-relaxed mt-3">{item.a}</p>
           </details>
         ))}
       </div>
-      <p class="mt-10 text-cream-100/45 text-xs leading-relaxed text-center max-w-xl mx-auto">
+      <p class="mt-10 text-cream-100/75 text-xs leading-relaxed text-center max-w-xl mx-auto">
         This page provides general information about Pennsylvania law. It is not legal advice, and reading it does not create an attorney-client relationship. Every case is different — speak with an attorney about your specific situation.
       </p>
     </div>
