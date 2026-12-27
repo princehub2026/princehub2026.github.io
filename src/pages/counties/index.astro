@@ -19,7 +19,7 @@ import { counties } from "../../data/counties";
       {counties.map((c) => (
         <a href={`/counties/${c.slug}`} class="block border-t pt-5 group border-gold-500/30">
           <h2 class="font-serif text-xl text-navy-900 group-hover:text-gold-600 transition-colors">{c.name}</h2>
-          <p class="text-sm text-navy-900/60 mt-1.5">
+          <p class="text-sm text-navy-900/75 mt-1.5">
             {c.status === "single-court" ? c.courtCountNote : `${c.courtCount} Magisterial District Courts`}
           </p>
         </a>
