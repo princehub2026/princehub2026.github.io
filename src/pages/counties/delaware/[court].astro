@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getCounty } from "../../../data/counties";
+import { municipalityCount, townNames, townList } from "../../../data/courtTowns";
 
 const county = getCounty("delaware")!;
 
@@ -22,7 +23,8 @@ const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeU
 const NUMBER_WORDS: Record<number, string> = { 16: "sixteen", 18: "eighteen", 26: "twenty-six", 29: "twenty-nine" };
 const countWord = NUMBER_WORDS[county.courtCount] ?? String(county.courtCount);
 const city = court.cityStateZip.split(",")[0];
-const muniCount = court.townships ? court.townships.split(",").length : 0;
+const muniCount = municipalityCount(court);
+const towns = townNames(court, county.courts ?? []);
 const deptCount = court.policeDepartments ? court.policeDepartments.length : 0;
 const siblings = (county.courts ?? []).filter((c) => c.slug !== court.slug);
 const isVacant = court.judge.toLowerCase().startsWith("vacant");
@@ -75,15 +77,15 @@ const schema = {
 };
 ---
 <BaseLayout
-  title={`D.C. ${court.dcNumber} — Delaware County Magisterial District Court`}
-  description={`Magisterial District Court ${court.dcNumber} in Delaware County, PA — Judge ${court.judge}. Address, phone, municipalities served, and directions.`}
+  title={`${townList(towns, 40)} District Court ${court.dcNumber}, Delaware County`}
+  description={`Magisterial District Court ${court.dcNumber} in Delaware County, PA serves ${townList(towns, 70)}. Address, phone, police departments and directions.`}
 >
   <section class="bg-navy-950 glow-top noise pt-14 pb-12 sm:pt-16 sm:pb-14 relative overflow-hidden">
-    <div class="absolute inset-0 opacity-[0.04] flex items-center justify-center pointer-events-none">
+    <div class="absolute inset-0 opacity-[0.04] flex items-center justify-center pointer-events-none" style="position:absolute;">
       <img src="/images/logo-crest.png" alt="" aria-hidden="true" class="h-[380px] w-auto" />
     </div>
     <div class="mx-auto max-w-3xl px-6 relative">
-      <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/45 mb-8 flex flex-wrap gap-x-2">
+      <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-8 flex flex-wrap gap-x-2">
         <a href="/counties" class="hover:text-gold-400">Counties</a><span aria-hidden="true">/</span>
         <a href="/counties/delaware" class="hover:text-gold-400">Delaware County</a><span aria-hidden="true">/</span>
         <span>D.C. {court.dcNumber}</span>
@@ -97,13 +99,14 @@ const schema = {
         <div class="mb-8 text-center py-8 border-t border-b border-gold-500/30">
           <p class="text-gold-500 text-[10px] tracking-wide-lg uppercase mb-3">Magisterial District</p>
           <p class="font-serif text-gold-400 text-5xl sm:text-6xl leading-none" style="text-shadow: 0 0 30px rgba(201,164,74,0.4);">{court.dcNumber}</p>
-          <p class="text-cream-100/50 text-[11px] tracking-wide-sm uppercase mt-3">Delaware County · {city}</p>
+          <p class="text-cream-100/75 text-[11px] tracking-wide-sm uppercase mt-3">Delaware County · {city}</p>
         </div>
       )}
 
-      <h1 class="font-serif text-cream-50 text-3xl sm:text-4xl text-center">{court.judge}</h1>
+      <h1 class="font-serif text-cream-50 text-3xl sm:text-4xl text-center leading-tight text-balance">{townList(towns, 60)}</h1>
       <div class="glow-rule w-14 mx-auto mt-5"></div>
-      <p class="text-cream-100/55 text-sm text-center mt-2">
+      <p class="font-serif text-cream-50 text-xl text-center mt-5">{court.judge}</p>
+      <p class="text-cream-100/75 text-sm text-center mt-1">
         {isVacant ? "Seat currently vacant — office operating as usual" : "Presiding Magisterial District Judge"}
       </p>
 
@@ -112,7 +115,7 @@ const schema = {
           {stats.map((s) => (
             <div>
               <p class="font-serif text-gold-400 text-2xl">{s.value}</p>
-              <p class="text-cream-100/45 text-[10px] tracking-wide-sm uppercase mt-1">{s.label}</p>
+              <p class="text-cream-100/75 text-[10px] tracking-wide-sm uppercase mt-1">{s.label}</p>
             </div>
           ))}
         </div>
@@ -131,8 +134,8 @@ const schema = {
         <div>
           <p class="text-gold-600 text-[11px] tracking-wide-sm uppercase mb-2">Contact</p>
           <a href={`tel:${court.phone.replace(/\D/g, "")}`} class="text-navy-900 block hover:text-gold-600">{court.phone}</a>
-          {court.fax && <p class="text-navy-900/60 text-sm mt-1">Fax {court.fax}</p>}
-          {court.criminalProceedings && <p class="text-navy-900/60 text-sm mt-3">Criminal proceedings: {court.criminalProceedings}s</p>}
+          {court.fax && <p class="text-navy-900/75 text-sm mt-1">Fax {court.fax}</p>}
+          {court.criminalProceedings && <p class="text-navy-900/75 text-sm mt-3">Criminal proceedings: {court.criminalProceedings}s</p>}
         </div>
       </div>
 
@@ -151,9 +154,9 @@ const schema = {
           </ul>
         )}
         {deptCount === 0 && !court.pspNote && (
-          <p class="text-navy-900/60 text-sm leading-relaxed">We're still confirming which department(s) report to this court — check back soon, or call the attorney directly.</p>
+          <p class="text-navy-900/75 text-sm leading-relaxed">We're still confirming which department(s) report to this court — check back soon, or call the attorney directly.</p>
         )}
-        {court.pspNote && <p class="text-navy-900/55 text-xs leading-relaxed mt-3">{court.pspNote}</p>}
+        {court.pspNote && <p class="text-navy-900/75 text-xs leading-relaxed mt-3">{court.pspNote}</p>}
       </div>
 
       {court.note && (
@@ -186,7 +189,7 @@ const schema = {
       </p>
       <p class="mt-5 text-navy-900/75 text-sm leading-relaxed">
         Parking, which entrance to use, how early to arrive, how a given courtroom handles its list — those questions deserve a
-        real answer rather than a guess. Call this court directly at <a href={`tel:${court.phone.replace(/\D/g, "")}`} class="border-b border-gold-500 text-gold-600">{court.phone}</a>, or call Yakubu Law at <a href={`tel:${PHONE_TEL}`} class="border-b border-gold-500 text-gold-600">{PHONE}</a> to talk through your case.
+        real answer rather than a guess. Call this court directly at <a href={`tel:${court.phone.replace(/\D/g, "")}`} class="border-b border-gold-500 text-gold-600 whitespace-nowrap">{court.phone}</a>, or call Yakubu Law at <a href={`tel:${PHONE_TEL}`} class="border-b border-gold-500 text-gold-600 whitespace-nowrap">{PHONE}</a> to talk through your case.
       </p>
     </div>
   </section>
@@ -201,7 +204,7 @@ const schema = {
               {item.q}
               <span class="text-gold-400 text-lg group-open:rotate-45 transition-transform">+</span>
             </summary>
-            <p class="text-cream-100/65 text-sm leading-relaxed mt-3">{item.a}</p>
+            <p class="text-cream-100/75 text-sm leading-relaxed mt-3">{item.a}</p>
           </details>
         ))}
       </div>
