@@ -11,6 +11,7 @@
 export const FIRM = {
   name: "Yakubu Law",
   attorney: "Prince Charles Yakubu",
+  tagline: "Criminal Defense & Personal Injury",
   url: "https://yakubulaw.com",
   phone: "484-944-0834",
   phoneTel: "+1-484-944-0834",
@@ -59,6 +60,7 @@ export const firmNode = {
     name,
   })),
   knowsLanguage: "en",
+  knowsAbout: ["Criminal defense", "DUI defense", "Personal injury"],
   founder: {
     "@type": "Person",
     name: FIRM.attorney,

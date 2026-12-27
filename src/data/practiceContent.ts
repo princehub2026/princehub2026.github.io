@@ -3,6 +3,7 @@
 // 2025 PA Consolidated Statutes; attorney-reviewed before publication.
 
 import { collegeCampusContent } from "./collegeContent";
+import { personalInjuryContent } from "./personalInjuryContent";
 
 export interface ContentSection {
   heading: string;
@@ -23,6 +24,8 @@ export interface PracticeContent {
 export const practiceContent: Record<string, PracticeContent> = {
 
   "college-campus-cases": collegeCampusContent,
+
+  "personal-injury": personalInjuryContent,
 
   "criminal-defense": {
     sections: [

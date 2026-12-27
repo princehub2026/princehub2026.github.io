@@ -93,6 +93,13 @@ export const practiceAreas: PracticeArea[] = [
     ],
   },
   {
+    slug: "personal-injury",
+    name: "Personal Injury",
+    short: "Car, motorcycle, truck and bus crashes, falls, and other injuries.",
+    intro:
+      "A crash or a fall can leave you with bills, missed work, and an insurance adjuster calling before you know how badly you're hurt. Free consultations on injury claims in Bucks, Chester, Delaware, Montgomery and Philadelphia counties.",
+  },
+  {
     slug: "dui-defense",
     name: "DUI Defense",
     short: "Driving under the influence charges, at every tier.",
