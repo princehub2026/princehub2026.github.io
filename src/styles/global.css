@@ -38,6 +38,28 @@
     outline: 2px solid var(--color-gold-500);
     outline-offset: 3px;
   }
+  input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--color-gold-600);
+    outline-offset: 2px;
+  }
+  main:focus {
+    outline: none;
+  }
+  /* hidden until a keyboard user tabs to it */
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -6rem;
+    z-index: 60;
+    padding: 0.75rem 1.25rem;
+    background: var(--color-cream-50);
+    color: var(--color-navy-900);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .skip-link:focus {
+    top: 1rem;
+  }
 }
 
 @layer utilities {
