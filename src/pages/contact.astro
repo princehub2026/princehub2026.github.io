@@ -63,7 +63,7 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
         <p class="text-navy-900/75 text-xs tracking-wide-sm uppercase mb-1">Fees</p>
         <p class="text-navy-900/70 text-sm leading-relaxed">
           Most criminal matters are handled on a flat fee. Every case is different, so no price can be
-          quoted before I know the facts — but once a fee is quoted, there are no hidden costs.
+          quoted before I know the facts — but the written fee agreement will spell out the fee and what it covers.
         </p>
         <p class="text-navy-900/70 text-sm leading-relaxed mt-3">
           Personal injury cases are handled on a contingency fee. If there is no recovery, you owe
@@ -105,20 +105,20 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
               <label for="name" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Name</label>
-              <input id="name" name="name" type="text" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
+              <input id="name" name="name" type="text" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600" />
             </div>
             <div>
               <label for="phone" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Phone</label>
-              <input id="phone" name="phone" type="tel" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
+              <input id="phone" name="phone" type="tel" required class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600" />
             </div>
           </div>
           <div>
             <label for="email" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Email</label>
-            <input id="email" name="email" type="email" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500" />
+            <input id="email" name="email" type="email" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600" />
           </div>
           <div>
             <label for="matter" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">What is this about? <span class="normal-case text-navy-900/75">(optional)</span></label>
-            <select id="matter" name="matter" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500">
+            <select id="matter" name="matter" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600">
               <option value="">Select one</option>
               <option value="Criminal or traffic matter">Criminal or traffic matter</option>
               <option value="Personal injury">Personal injury</option>
@@ -128,19 +128,19 @@ const WEB3FORMS_KEY = "77a6036d-982b-4541-b6dd-07354262c6a0";
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
               <label for="county" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">County</label>
-              <select id="county" name="county" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500">
+              <select id="county" name="county" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600">
                 <option value="">Select a county</option>
                 {counties.map((c) => <option value={c.slug}>{c.name}</option>)}
               </select>
             </div>
             <div>
               <label for="docket" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Docket Number <span class="normal-case text-navy-900/75">(optional)</span></label>
-              <input id="docket" name="docket" type="text" placeholder="If known — it's on your court paperwork" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 placeholder:text-navy-900/75 placeholder:text-sm focus:outline-none focus:border-gold-500" />
+              <input id="docket" name="docket" type="text" placeholder="If known — it's on your court paperwork" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 placeholder:text-navy-900/75 placeholder:text-sm focus:border-gold-600" />
             </div>
           </div>
           <div>
             <label for="message" class="block text-[11px] tracking-wide-sm uppercase text-navy-900/75 mb-1.5">Message</label>
-            <textarea id="message" name="message" rows="5" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:outline-none focus:border-gold-500"></textarea>
+            <textarea id="message" name="message" rows="5" class="w-full border-0 border-b border-navy-900/25 bg-transparent py-3 focus:border-gold-600"></textarea>
           </div>
           <p class="text-navy-900/75 text-xs leading-relaxed mt-1">
             Submitting this form does not create an attorney-client relationship. Please don't
