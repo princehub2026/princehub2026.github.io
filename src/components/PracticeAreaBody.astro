@@ -46,7 +46,7 @@ const schema = content
 <section class="relative overflow-hidden bg-navy-950 glow-top noise pt-14 pb-12 sm:pt-20 sm:pb-16">
   <img src="/images/logo-crest.png" alt="" aria-hidden="true" class="hidden sm:block absolute h-[340px] w-auto pointer-events-none select-none" style="position:absolute; right:-3rem; top:50%; transform:translateY(-50%); opacity:0.09;" />
   <div class="relative mx-auto max-w-4xl px-6">
-    <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-6 flex flex-wrap gap-x-2">
+    <nav aria-label="Breadcrumb" class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-6 flex flex-wrap gap-x-2">
       {breadcrumb.map((b, i) => (
         <>
           {i > 0 && <span aria-hidden="true">/</span>}
@@ -71,7 +71,7 @@ const schema = content
       <div class="grid sm:grid-cols-2 gap-x-10 gap-y-6">
         {area.children.map((c) => (
           <a href={`${parentPath}/${c.slug}`} class="block border-t pt-4 group border-gold-500/30">
-            <h3 class="font-serif text-lg text-navy-900 group-hover:text-gold-600 transition-colors">{c.name}</h3>
+            <h2 class="font-serif text-lg text-navy-900 group-hover:text-gold-600 transition-colors">{c.name}</h2>
             <p class="text-sm text-navy-900/75 mt-1">{c.short}</p>
           </a>
         ))}
