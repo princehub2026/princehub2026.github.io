@@ -8,22 +8,22 @@ const PHONE_TEL = "484-944-0834".replace(/\D/g, "");
 <header id="site-header" class="sticky top-0 z-50 backdrop-blur border-b border-gold-500/30 transition-colors duration-300" style="background-color: rgba(4,9,20,0.86);">
   <div class="mx-auto max-w-7xl px-5 sm:px-8">
     <div class="flex items-center justify-between h-20 sm:h-24">
-      <a href="/" class="flex items-center gap-3 shrink-0" aria-label="Yakubu Law — Home">
-        <img src="/images/logo-crest.png" alt="Yakubu Law crest" class="h-12 sm:h-14 w-auto crest-glow" />
+      <a href="/" class="flex items-center gap-3 shrink-0">
+        <img src="/images/logo-crest.png" alt="Yakubu Law home" class="h-12 sm:h-14 w-auto crest-glow" />
         <span class="hidden sm:flex flex-col leading-tight">
           <span class="font-serif text-xl tracking-wide-sm text-cream-50">YAKUBU LAW</span>
           <span class="text-[10px] tracking-wide-lg uppercase foil-text">{FIRM.tagline}</span>
         </span>
       </a>
 
-      <nav class="hidden lg:flex items-center gap-4 xl:gap-8 text-xs xl:text-sm whitespace-nowrap tracking-wide-sm uppercase text-cream-100/80">
+      <nav aria-label="Main" class="hidden lg:flex items-center gap-4 xl:gap-8 text-xs xl:text-sm whitespace-nowrap tracking-wide-sm uppercase text-cream-100/80">
         <a href="/about" class="wipe-link hover:text-gold-400 transition-colors">About</a>
 
         <div class="relative group">
           <button class="uppercase wipe-link flex items-center gap-1 hover:text-gold-400 transition-colors py-8">
             Practice Areas
           </button>
-          <div class="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block pt-0">
+          <div class="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block group-focus-within:block pt-0">
             <div class="w-[560px] bg-navy-900 border border-gold-500/35 shadow-2xl p-6 flex gap-x-8 normal-case tracking-normal">
               <div class="flex-1 flex flex-col gap-y-3">
                 {practiceAreas.filter((pa) => pa.children).map((pa) => (
@@ -50,7 +50,7 @@ const PHONE_TEL = "484-944-0834".replace(/\D/g, "");
           <button class="uppercase wipe-link flex items-center gap-1 hover:text-gold-400 transition-colors py-8">
             Counties
           </button>
-          <div class="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block">
+          <div class="absolute left-1/2 -translate-x-1/2 top-full hidden group-hover:block group-focus-within:block">
             <div class="w-64 bg-navy-900 border border-gold-500/35 shadow-2xl p-5 flex flex-col gap-3 normal-case tracking-normal">
               {counties.map((c) => (
                 <a href={`/counties/${c.slug}`} class="text-cream-50 hover:text-gold-400 text-[13px]">{c.name}</a>
