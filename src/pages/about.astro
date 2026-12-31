@@ -40,8 +40,8 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
           Then I spent five years as a public defender. Every person I protected had been
           accused and needed someone in their corner. My job, to make sure the government
           proved exactly what it claimed it could prove, to the letter. In one case, it came
-          down to two seconds out of hours of body camera footage — a single statement changed
-          the outcome. That's the same attention to detail the DA's office taught me to
+          down to two seconds out of hours of body camera footage — a single statement became
+          central to the defense. That's the same attention to detail the DA's office taught me to
           respect, because that's often where cases are won.
         </p>
         <p>
@@ -118,11 +118,11 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
       <div class="grid sm:grid-cols-3 gap-10">
         {[
           { title: "Direct Access", body: "You deal directly with me, the attorney handling your case." },
-          { title: "Clear Communication", body: "You'll know where your case stands, at every stage." },
-          { title: "Trial-Ready Strategy", body: "Every case is prepared with the same rigor, whether it resolves through negotiation or in front of a jury." },
+          { title: "Clear Communication", body: "I'll keep you updated on where your case stands and explain what comes next." },
+          { title: "Trial-Ready Strategy", body: "I prepare cases with trial in mind, whether they resolve through negotiation or in front of a jury." },
         ].map((item) => (
           <div class="text-center sm:text-left">
-            <h3 class="font-serif text-lg text-navy-900 mb-2">{item.title}</h3>
+            <h2 class="font-serif text-lg text-navy-900 mb-2">{item.title}</h2>
             <p class="text-navy-900/70 text-sm leading-relaxed">{item.body}</p>
           </div>
         ))}
