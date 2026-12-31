@@ -19,7 +19,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
   description={`Criminal defense representation in ${county.name}, Pennsylvania. Court directory, jail information, and direct access to the attorney.`}
 >
   <section class="bg-navy-950 glow-top noise pt-16 pb-12 sm:pt-20 sm:pb-16 text-center">
-    <nav class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-5">
+    <nav aria-label="Breadcrumb" class="text-[11px] tracking-wide-sm uppercase text-cream-100/75 mb-5">
       <a href="/counties" class="hover:text-gold-400">Counties</a> <span aria-hidden="true">/</span> {county.name}
     </nav>
     <h1 class="font-serif text-cream-50 text-4xl sm:text-5xl">{county.name}</h1>
@@ -150,9 +150,9 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
                
               >
                 <p class="text-gold-500 text-xs tracking-wide-sm uppercase">D.C. {court.dcNumber}</p>
-                <h3 class="font-serif text-cream-50 text-base mt-1 group-hover:text-gold-400 transition-colors">
+                <h2 class="font-serif text-cream-50 text-base mt-1 group-hover:text-gold-400 transition-colors">
                   {court.judge}
-                </h3>
+                </h2>
                 <p class="text-cream-100/75 text-sm mt-1">{court.cityStateZip}</p>
               </a>
             ))}
@@ -169,7 +169,7 @@ const PHONE_TEL = PHONE.replace(/\D/g, "");
             <div class="flex flex-col gap-8">
               {county.diversionPrograms.map((program) => (
                 <div>
-                  <h3 class="font-serif text-lg text-navy-900 mb-2">{program.name}</h3>
+                  <h2 class="font-serif text-lg text-navy-900 mb-2">{program.name}</h2>
                   <p class="text-navy-900/70 text-sm leading-relaxed">{program.description}</p>
                 </div>
               ))}
